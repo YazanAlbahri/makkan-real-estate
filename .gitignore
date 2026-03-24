@@ -1,0 +1,14 @@
+# Flutter
+frontend/build/
+frontend/.dart_tool/
+
+# Laravel
+backend/vendor/
+backend/node_modules/
+backend/.env
+
+# General
+*.log
+.DS_Store
+.vscode/
+.idea/
